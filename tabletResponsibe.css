@@ -1,0 +1,77 @@
+@media (max-width : 1023px) {
+    body{
+        background-color: whitesmoke;
+    }
+    .icon-hamburger{
+        display: block;
+        /* position: fixed; */
+    }
+    .navbarDiv{
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        background-color: #458FF6;
+        width: 100%; 
+        text-align: center;
+        transform: 0.3s;       
+    }
+    .nav-item{
+        margin: 15px 0;
+        
+    }
+    .navbarDiv div a{
+        color: white;
+    }
+    .navbarDiv.active{
+        left: 0;
+    }
+    /* hero section  */
+    .hero-section{
+        flex-direction: column;
+    }
+    /* service section  */
+    .service-box{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    /* about section  */
+    .about{
+        flex-direction: column;
+        align-items: center;
+    }
+    .about img{
+       margin: 20px 0;
+    }
+
+    /* review section  */
+    .review-section h1{
+        position: relative;
+        top: 0px;
+    }
+    .review{
+        flex-direction: column;
+        align-items: center;
+    }
+    .revw-right{
+        position: relative;
+        top: 0px;
+    }
+    .articles-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .articles-container {
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   
+    }
+    .footer-content {
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+    }
+    
+}

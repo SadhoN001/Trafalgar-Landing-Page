@@ -1,0 +1,41 @@
+@media (max-width : 767px) {
+    /* body{
+        background-color: gold;
+       
+    } */
+    /* hero section  */
+    .hero-section{
+        flex-direction: column;
+    }
+    /* service section  */
+    .service-box{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        /* gap: 40px; */
+    }
+
+    .review-section{
+        height: 650px;
+        background: linear-gradient(to right, #5A98F2, #67C3F3);
+    }
+    .revw-left{
+        flex-direction: column;
+        margin-bottom: 10px;
+    }
+    .revw-right{
+        padding: 10px;
+    }
+    .articles-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+   
+    }
+    .footer {
+        padding: 40px 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
